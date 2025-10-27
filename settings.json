@@ -1,0 +1,110 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+	"show_completions_on_input": true,
+	"edit_predictions": {
+		"mode": "eager"
+	},
+	"features": {
+		// "edit_prediction_provider": "openrouter"
+	},
+
+	"show_edit_predictions": false,
+	"agent": {
+		"inline_assistant_model": {
+			"provider": "openrouter",
+			"model": "minimax/minimax-m2:free"
+		},
+		"default_model": {
+			"provider": "openrouter",
+			"model": "qwen/qwen3-14b:free"
+		},
+		"model_parameters": []
+	},
+	"disable_ai": false,
+	"git": {
+		"inline_blame": {
+			"show_commit_summary": true
+		}
+	},
+	"use_system_window_tabs": false,
+	"bottom_dock_layout": "contained",
+	"tabs": {
+		"file_icons": true,
+		"git_status": true
+	},
+	"title_bar": {
+		"show_menus": true,
+		"show_branch_name": true,
+		"show_branch_icon": true
+	},
+	"use_smartcase_search": true,
+	"diagnostics": {
+		"inline": {
+			"enabled": true
+		}
+	},
+	"prettier": {
+		"allowed": true
+	},
+	"theme": "Nightfox - blurred",
+	"project_panel": {
+		"dock": "right",
+		"auto_fold_dirs": false
+	},
+	"ui_font_size": 15,
+	"ui_font_family": "SF Pro Text",
+	"ui_font_weight": 490,
+	"buffer_font_size": 18.0,
+	"terminal": {
+		"font_size": 16,
+		"font_family": "Iosevka Nerd Font Mono",
+		"font_weight": 400
+	},
+	"buffer_line_height": { "custom": 2 },
+	"current_line_highlight": "gutter",
+	"buffer_font_family": "Iosevka Nerd Font Mono",
+	"show_wrap_guides": false,
+	"buffer_font_weight": 500.0,
+	"soft_wrap": "editor_width",
+	"restore_on_startup": "last_session",
+	"hard_tabs": true,
+	// "jsx_tag_auto_close":{"enabled": },
+	"autosave": {
+		"after_delay": {
+			"milliseconds": 50
+		}
+	},
+
+	"experimental.theme_overrides": {
+		// "editor.document_highlight.bracket_background": "#A2F4FD4D",
+		"editor.document_highlight.bracket_background": "oklch(0.816 0.133 221 / 0.88)",
+		"syntax": {
+			"comment": {
+				"color": "#B161A3"
+			}
+		}
+	},
+	// testing
+	"languages": {
+		"Markdown": {
+			"show_edit_predictions": true
+		},
+		"Python": {
+			"language_servers": ["pyright", "ruff"],
+			"format_on_save": "off",
+			"formatter": [
+				{
+					"language_server": { "name": "ruff" }
+				}
+			]
+		}
+	},
+	"use_autoclose": true
+}

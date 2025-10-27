@@ -1,0 +1,40 @@
+// Zed keymap
+//
+// For information on binding keys, see the Zed
+// documentation: https://zed.dev/docs/key-bindings
+//
+// To see the default key bindings run `zed: open default keymap`
+// from the command palette.
+[
+	{
+		"context": "Workspace",
+		"bindings": {
+			// "shift shift": "file_finder::Toggle"
+			"cmd-r": ["task::Spawn", { "task_name": "pyhon-run" }]
+		}
+	},
+	{
+		"context": "Editor && vim_mode == insert",
+		"bindings": {
+			// "j k": "vim::NormalBefore"
+		}
+	},
+	{
+		"context": "Workspace",
+		"bindings": {
+			"cmd-b": "workspace::ToggleRightDock"
+		}
+	},
+	{
+		"context": "Workspace",
+		"bindings": {
+			"alt-cmd-b": "workspace::ToggleLeftDock"
+		}
+	},
+	{
+		"context": "Workspace",
+		"bindings": {
+			"cmd-shift-p": "command_palette::Toggle"
+		}
+	}
+]
